@@ -1,0 +1,56 @@
+# Byte-compiled / optimized / ambient files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Python virtual environments
+.venv/
+env/
+venv/
+ENV/
+
+# Output directories & dynamic runtime data
+out/
+scratch/
+logs/
+**/logs/
+
+# Model binaries (downloaded automatically via scripts/download_models.py per licenses)
+models/
+*.onnx
+
+# Raw surveillance video datasets (downloaded via Google Drive link)
+data/*.mp4
+data/*.avi
+data/*.mkv
+data/*.mov
+
+# Personal face crops & privacy preservation
+*.jpg
+*.jpeg
+*.png
+
+# SQLite databases generated during runs
+*.db
+
+# Original unmodified backup files (preserved locally on disk)
+*.orig
+
+# Historical large PNG benchmark dumps & trial runs (preserved locally on disk)
+benchmarks/
+optimized_v1/
+optimized_v2/
+optimized_v3/
+optimized_v4a/
+optimized_v4b/
+optimized_v4/
+baseline_results/out/
+final_dataset_evaluation/*/
+
+# Ensure verified evaluation summaries and baseline JSON are tracked
+!baseline_results/baseline.json
+!final_dataset_evaluation/consolidated_summary.json
+config.json
+*.v3
+*.v4a
